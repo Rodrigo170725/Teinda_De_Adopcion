@@ -1,6 +1,6 @@
-import { schema, Model} from mongoose
+import { Schema, model} from "mongoose";
 
-const EsquemaAnimalitos = new schema({
+const EsquemaAnimalitos = new Schema({
     Especie:String ,
    Raza:String,
    Nombre:String ,
@@ -16,4 +16,4 @@ const EsquemaAnimalitos = new schema({
 })  
 
 
-const TablAlumno = model("Tabla de Animalitos", EsquemaAnimalitos)//Creacion de tabla en BD
+export const TablaAnimalitos = new model("Tabla de Animalitos", EsquemaAnimalitos)//Creacion de tabla en BD

@@ -1,13 +1,13 @@
-import { schema, Model} from mongoose
+import { Schema, model} from "mongoose";
 
-const EsquemaDueño= new schema({
+const EsquemaDueño= new Schema({
    Dueño:String,
-    Domicilio=String,
-    Telefono= Number,
-    Fecha=String,
-    correo:Float64Array,
+    Domicilio: String,
+    Telefono: Number,
+    Fecha: String,
+    correo: String
 
 }) //Esqueleto o campos de una tabla 
 
 
-const TablaDueño= model("Tabla de alumnos reprobados", EsquemaDueño)//Creacion de tabla en BD
+export const TablaDueño= new model("Tabla de alumnos reprobados", EsquemaDueño)//Creacion de tabla en BD

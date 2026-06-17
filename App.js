@@ -3,7 +3,7 @@ import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv'; 
 import { test } from './backend/controllers/animalitos.controllers.js'; 
-import { test } from './backend/controllers/dueño.controllers.js';
+import { test2 } from './backend/controllers/dueño.controllers.js';
 
 dotenv.config();
 mongoose.connect(process.env.url_bd)
@@ -16,3 +16,4 @@ app.use(cors());
 app.listen(4000, () => console.log('Funciona el servidor'));
 
 test();
+test2();
